@@ -7,7 +7,7 @@
 
 ## [Coursera](https://www.coursera.org/) 강의
 
-- [Machine Learning - Andrew Ng](https://github.com/CharlesAnHalJulige/LearningStudy/wiki)
+- [Machine Learning - Andrew Ng](https://www.coursera.org/learn/machine-learning/home/welcome)
 
 ## [Kaggle](https://www.kaggle.com/) tutorial, competition
 
